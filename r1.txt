@@ -1,0 +1,231 @@
+Cloud Introduction  
+• What is Cloud computing?  
+• Characteristics of Cloud Computing  
+• Cloud Implementation Models  
+• Advantages of cloud computing  
+• Cloud Service models  
+DevOps Introduction  
+• Why DevOPS ?  
+• DevOPS Introduction  
+• Software Development Life Cycle (SDLC)  
+• Agile  
+• DevOps Basics  
+Linux  
+• Linux Introduction  
+• Flavours On Linux  
+• Linux History  
+• Linux Advantages  
+• System Information  
+• Hardware Information  
+• File Commands  
+• Vim Editor  
+• Users 
+• Groups  
+• File Permissions  
+• Networking  
+• Compression/archive  
+• Disk Usage  
+• Package Installation  
+• Scripting  
+• Fhs/directory System  
+• Linux Filters  
+• Project  
+GIT  
+• Vcs History  
+• Revision Control System  
+• Subversion  
+• Git Stages  
+• Working Directory  
+• Staging Area  
+• Repository (Local, Central, Remote)  • Git Installation  
+• Git Add  
+• Git Commit  
+• Git Status  
+• Commit A File Using Git  
+• Configuration Of User  
+• Ignoring Content  
+• Git Hub  
+• Git Repo’s (Private & Public) 
+• Git Push  
+• Git Pull  
+• Git Cloning  
+• Git Branch  
+• Git Merge  
+• Git Fork  
+• Git Stash  
+• Git Revert  
+• Git Merge  
+• Github Fileadd  
+• Advantages & Disadvantages  
+• Interview Questions  
+Shell Script  
+• Shell Basics  
+• Shell Environment & Environment Variables  • Writing the first script  
+• Writing Shell Script and Executing a Basic Script  • Variables (default variables)  
+• Mathematical expressions  
+• Shell Scripting Conditional statements  • If-else-elif  
+• Test command  
+• Operators  
+• Loops  
+• While  
+• For 
+Maven  
+• Introduction  
+• Java Project Structure  • Problems Without Maven  • What Maven Does  
+• What Is Build Tool?  
+• xml File  
+• Requirements For Build  • Maven Architecture  • Maven Build Life Cycle  • Maven Compile  
+• Maven Test  
+• Maven Package  
+• Maven Deploy  
+• Maven Clean  
+• Maven Directory Structure  • Generating War File  • Generating Jar File  
+• Maven Vs Ant  
+• Interview Questions  
+Jenkins  
+• Introduction  
+• Workflow  
+• Advantages  
+• Jenkins Alternatives  • Master – Slave Concept 
+• Jenkins Setup  
+• Java Installation  
+• Git Integration  
+• Maven Integration  
+• Jobs In Jenkins  
+• Maven Job, Task  
+• Parameter Building  
+• Choice Parameter  
+• File Parameter  
+• Branch Building  
+• Schedule Project  
+• Linked Projects  
+• Jenkinsfile writing  
+• Pipelines  
+• User Management  
+• Job as Code examples  • Interview Question  
+Docker  
+• Introduction  
+• Level Virtualization  
+• Docker Commands  
+• Build Image From Container  • Docker File  
+• Docker File Components  • Docker File Creation  
+• Docker Volumes  
+• Uses Of Volumes 
+• Creating Volumes  
+• Creating Volumes By Using Commands  • Volumes (Container – Container)  • Volumes (Host – Container)  
+• Creating A Volume From File  
+• Docker Port Mapping  
+• Docker Hub  
+• Docker Push  
+• Docker Pull  
+• Some Advance Commands  
+• Interview Questions  
+Kubernetes  
+• History  
+• Online Platform For K8s  
+• Cloud Based K8s  
+• Installation Tools  
+• Container Scaleup Problems  
+• Features  
+• Docker Swarm Vs K8s  
+• Architecture  
+• Master Components  
+• Node Components  
+• Working With K8s  
+• Role Of Master  
+• Components Of Control Plane  o Kube-api Server  
+o Etdc 
+o Features  
+o Kube-scheduler  
+o Control Manager  
+• Node Components  
+o Kubelet  
+o Container Engine  
+o Kube-proxy  
+• Pod  
+o Multi Container Pod  
+o Limitations  
+o Higher Level K8s Objects  
+o Important Notations  
+o Working  
+• Bootstraping The Master Node (In Master)  • Minkube Installation  
+• Kubectl Installation  
+• Deploying An App via Jenkins CICD  • Interview Questions  
+Ansible  
+• History  
+• Advantages & Disadvantages  
+• Ansible Workflow  
+• Chef Workflow  
+• Ansible Inventory Host Pattern  
+• Host Patterns  
+• Ad-hoc Commands  
+• Ansible Modules 
+• Playbooks  
+• Yaml  
+• Variables  
+• Handlers  
+• Loops  
+• Conditions  
+• Vault  
+• User info  
+• DiƯerences B/W Tools  
+• Interview Questions  
+Prometheus/Observability  
+• History  
+• Why History  
+• Features  
+• Phases Of Monitoring  
+• Prometheus/Observability Architecture  
+• How It Works  
+• Pre Requisites  
+• Dashboard Overview  
+• Installation Of Prometheus/Observability  
+• Google Cloud Observability  
+• Interview Questions  
+Future Software Architecture Discussions  • Architecture Types  
+• Application Layer 
+• Presentation Layer  
+• Data Layer  
+• MicroServices Introduction  
+• How to design an Best Architecture for the given use-case and tools  
+Amazon Web Services Cloud  
+• Why Cloud ?  
+• AWS Account creation  
+• Provision the VM’s to do the Labs on daily basis  
+Amazon Elastic Compute Cloud(EC2)  • Introduction to EC2 and instance types  
+• Launch EC2(Linux and Windows)  
+• Generating custom Public Key and Private keys for EC2 instances  • Security groups  
+Amazon Simple Storage Service (S3)  • What is the Simple Storage Service (S3)?  
+• Bucket policies  
+• Access Control Lists(ACLs)  
+• Storage classes  
+• Versioning  
+• Replication  
+• Static Webhosting with S3 bucket  
+Amazon Virtual Private Cloud (VPC)  • Default VPC 
+• Subnets  
+Terraform  
+• Introduction to Terraform  
+• Installation to Terraform  
+• Main Commands for Terraform  
+• Terraform INIT  
+• Terrform Plan,Apply,Destroy,Refresh  
+• Terraform Creating Ec2  
+• Terraform Initialization  
+• Terraform State File  
+Amazon SG and IAM  
+• Security groups  
+• Introduction to IAM  
+• Users, Groups, Roles and Policies in IAM  • Hands on - Users, Groups, Roles and Policies in IAM  • AWS CLI  
+Hands-On Labs  
+• Git  
+• Maven  
+• Jenkins  
+• Docker  
+• CICD  
+• MicroServices Deployment 
+Real-time Projects  
+RoboShop Project Without Using DevOps Tools  
+In This Project We Are Going To Install All The Required Softwares That Are Used For  DiƯerent Purposes In Real Time Activites.  
+RoboShop using Ansible  
+In This Project We Are Going To Show case RoboShop Using Ansible
