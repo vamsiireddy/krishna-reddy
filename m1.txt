@@ -1,3 +1,6 @@
 this is my first line
 this is my second line 
 this is my third line
+this my fourth line after commit
+5th line 
+6th line
